@@ -79,7 +79,7 @@ export default function LoginPage() {
           </span>
 
           <span className="login-brand-name">
-            ARUNIKA<span>.</span>
+            ASHARUNIKA<span>.</span>
             <small>LEARNING MANAGEMENT SYSTEM</small>
           </span>
         </Link>
@@ -111,7 +111,7 @@ export default function LoginPage() {
             <p className="showcase-description">
               Satu ruang digital untuk belajar, berkembang, dan
               terhubung. Mulai perjalanan pembelajaranmu bersama
-              ARUNIKA.
+              ASHARUNIKA.
             </p>
 
             <div className="showcase-benefits">
@@ -149,7 +149,7 @@ export default function LoginPage() {
                 <GraduationCap size={46} />
               </span>
 
-              <strong>ARUNIKA</strong>
+              <strong>ASHARUNIKA</strong>
               <small>LEARNING ECOSYSTEM</small>
             </div>
 
@@ -265,7 +265,7 @@ export default function LoginPage() {
                 className="login-submit"
               >
                 <span>
-                  {loading ? "Memproses..." : "Sign in to ARUNIKA"}
+                  {loading ? "Memproses..." : "Sign in to ASHARUNIKA"}
                 </span>
 
                 {loading ? (
@@ -290,13 +290,13 @@ export default function LoginPage() {
             </div>
 
             <div className="login-card-footer">
-              <span>ARUNIKA LMS</span>
+              <span>ASHARUNIKA LMS</span>
               <span>LEARNING MANAGEMENT SYSTEM</span>
             </div>
           </div>
 
           <p className="login-footer">
-            © {new Date().getFullYear()} ARUNIKA LMS. All rights reserved.
+            © {new Date().getFullYear()} ASHARUNIKA LMS. All rights reserved.
           </p>
         </div>
       </section>

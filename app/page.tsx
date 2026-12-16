@@ -107,7 +107,7 @@ export default function Home() {
               <GraduationCap size={22} strokeWidth={2.2} />
             </span>
             <span className="brand-name">
-              ARUNIKA<span>.</span>
+              ASHARUNIKA<span>.</span>
               <small>LEARNING MANAGEMENT SYSTEM</small>
             </span>
           </Link>
@@ -206,7 +206,7 @@ export default function Home() {
                 <span className="preview-logo">
                   <GraduationCap size={15} />
                 </span>
-                <span>ARUNIKA</span>
+                <span>ASHARUNIKA</span>
               </div>
               <div className="preview-dots">
                 <i />
@@ -280,7 +280,7 @@ export default function Home() {
 
               <div className="preview-footer">
                 <span><span className="live-dot" /> Your learning space</span>
-                <span>ARUNIKA LMS</span>
+                <span>ASHARUNIKA LMS</span>
               </div>
             </div>
           </div>
@@ -383,7 +383,7 @@ export default function Home() {
             <span className="core-logo">
               <GraduationCap size={39} />
             </span>
-            <strong>ARUNIKA</strong>
+            <strong>ASHARUNIKA</strong>
             <small>LEARNING ECOSYSTEM</small>
           </div>
 
@@ -405,7 +405,7 @@ export default function Home() {
 
         <div className="platform-content" data-reveal>
           <div className="section-kicker">
-            <span /> THE ARUNIKA EXPERIENCE
+            <span /> THE ASHARUNIKA EXPERIENCE
           </div>
 
           <h2>
@@ -415,7 +415,7 @@ export default function Home() {
           </h2>
 
           <p>
-            ARUNIKA menghadirkan lingkungan pembelajaran digital yang
+            ASHARUNIKA menghadirkan lingkungan pembelajaran digital yang
             menghubungkan berbagai aktivitas akademik dalam satu platform.
             Lebih terorganisir bagi pengajar, lebih mudah diakses bagi siswa.
           </p>
@@ -508,7 +508,7 @@ export default function Home() {
           <div className="cta-decoration">
             <Sparkles size={110} strokeWidth={0.8} />
           </div>
-          <span className="cta-watermark">ARUNIKA</span>
+          <span className="cta-watermark">ASHARUNIKA</span>
         </div>
       </section>
 
@@ -520,7 +520,7 @@ export default function Home() {
               <GraduationCap size={22} />
             </span>
             <span className="brand-name">
-              ARUNIKA<span>.</span>
+              ASHARUNIKA<span>.</span>
               <small>LEARNING MANAGEMENT SYSTEM</small>
             </span>
           </Link>
@@ -536,7 +536,7 @@ export default function Home() {
         </div>
 
         <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} ARUNIKA LMS. All rights reserved.</span>
+          <span>© {new Date().getFullYear()} ASHARUNIKA LMS. All rights reserved.</span>
           <span>BUILT FOR BETTER LEARNING.</span>
         </div>
       </footer>
