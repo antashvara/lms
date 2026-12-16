@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useSession } from "next-auth/react";
 import { BookOpen, Plus, Search } from "lucide-react";
+import Link from "next/link";
 
 import AddMaterialModal from "@/components/guru/materi/add-material-modal";
 
@@ -162,9 +163,10 @@ export default function GuruMateriPage() {
       ) : (
         <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
           {filteredMaterials.map((material) => (
-            <div
+            <Link
               key={material._id}
-              className="rounded-xl border border-[#292B30] bg-[#111214] p-5 transition hover:border-[#3A3C42]"
+              href={`/guru/materi/${material._id}`}
+              className="block rounded-xl border border-[#292B30] bg-[#111214] p-5 transition hover:border-[#F59E0B]/50 hover:bg-[#151619]"
             >
               {/* Icon */}
               <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-[#1C1D20]">
@@ -215,7 +217,7 @@ export default function GuruMateriPage() {
                   }
                 )}
               </p>
-            </div>
+            </Link>
           ))}
         </div>
       )}
